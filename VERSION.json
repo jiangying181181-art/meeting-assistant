@@ -1,0 +1,12 @@
+{
+  "product": "meeting-assistant",
+  "version": "2.1.1",
+  "workbuddy": "stable",
+  "doubao": "preview",
+  "file_count": 55,
+  "asset": "Meeting-Assistant-v2.1.1-Windows-x64.zip",
+  "repository": "jiangying181181-art/meeting-assistant",
+  "license": "LicenseRef-MeetingAssistant-Personal-1.0",
+  "commercial_use": "prior-written-authorization",
+  "license_file": "LICENSE"
+}

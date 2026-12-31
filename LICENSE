@@ -1,0 +1,43 @@
+会议助手个人非商业使用许可 1.0
+Meeting Assistant Personal Noncommercial License 1.0
+Copyright (c) 2026 jiangying181181-art
+
+个人非商业使用免费。商业使用必须事先取得著作权人 jiangying181181-art 的书面授权。
+
+一、适用范围
+
+本许可从会议助手 V2.1.1 开始，适用于明确附带本许可且著作权人有权授权的程序、技能、脚本、模板和文档，以下合称“本软件”。公开源代码方便查看和学习。本许可对商业使用设有限制。
+
+二、个人免费使用
+
+个人在不代表单位、不为经营活动或客户服务的前提下，可免费下载安装、运行、备份本软件，用于个人学习、研究和日常非商业事务，也可为上述自用目的修改本软件。
+个人可在非商业场景中免费分享官方发布的完整原包，须保留全部版权声明、本许可、历史许可及第三方声明，不得暗示获得官方背书。建议直接分享官方发布链接。
+本许可不对用户自己的录音、会议内容或生成结果主张权利。第三方平台、模型和网络服务的费用、账号与使用条件由其提供方另行规定。
+
+三、商业使用和其他授权
+
+商业使用无论是否单独对软件收费，都须在使用前取得著作权人的书面授权。以下情形均属于本条所指的商业使用。
+
+1. 企业或经营者内部办公、业务会议、团队部署、员工代表企业使用，包括使用个人账号处理公司业务。
+2. 为客户提供收费录音、转写、整理、咨询、培训、技术支持、托管或其他营利服务。
+3. 集成到商业产品、付费服务、软件即服务（SaaS）或以引流、促销等方式获取商业利益的项目中。
+4. 销售、出租、收费分发、捆绑销售、改名贴牌或修改后用于商业目的。
+
+本许可未授予的其他权利由相应权利人保留。非个人的非商业机构使用、公开分发修改版或另行转授权等超出第二条的行为，也应另行取得许可。法定例外和第五条规定的已有权利不受影响。
+
+四、如何联系
+
+可在 https://github.com/jiangying181181-art/meeting-assistant/issues/new 发起商业授权咨询。该页面公开，请仅概述用途，切勿发布个人联系方式、账号凭据、录音、客户资料或商业秘密。
+授权以著作权人明确同意的书面内容为准，包括可留存的电子书面授权，按其中约定的对象、用途、期限和范围执行。提交申请、未获回复、下载成功、获得平台积分或支付第三方服务费均不构成商业授权。
+
+五、旧版、第三方及平台权利
+
+本许可不追溯改变先前已按 MIT 许可发布的版本或材料。对包括 V2.1.0 在内已获 MIT 授权的内容，原有许可继续有效，仍可按其条件商用。原许可全文保留在“历史许可/MIT-v2.1.0.txt”。旧版许可不自动涵盖本版新增且仅按本许可提供的内容。
+第三方软件、依赖、模型、服务及其他独立授权的部分，分别遵循各自的许可和条款，参见“运行环境/来源与许可.md”。本许可不扩大或缩减这些权利，也不影响适用法律保留的权利以及 GitHub 服务条款允许的查看和站内派生（Fork）等操作。
+
+六、责任与终止
+
+请在具备录音和内容处理所需权限的前提下使用，并自行核实转写及整理结果。在适用法律允许的范围内，本软件按现状提供，不保证无错误或适合特定用途。违反本许可时，本许可授予的相应权利终止。独立取得的许可不因此改变。
+
+English summary (the Chinese text governs)
+Free for personal, noncommercial use. Individuals may make private modifications and share the complete, unmodified official package free of charge with all notices intact for noncommercial purposes. Commercial use, including internal business use, paid services, commercial integration and resale, requires prior written authorization from jiangying181181-art. Previously MIT-licensed material remains available under MIT. Third-party terms and applicable statutory and platform rights remain unaffected.

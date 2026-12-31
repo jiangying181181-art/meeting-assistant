@@ -1,0 +1,38 @@
+name: Verify meeting assistant
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check release manifest, tracked files and skill versions
+        shell: pwsh
+        run: |
+          ./运行环境/verify.ps1
+          python -B -X utf8 ./运行环境/verify_release.py --tracked
+      - name: Check review generator with synthetic examples
+        shell: pwsh
+        run: python -B -X utf8 ./.codebuddy/skills/meeting-review/scripts/test_review.py
+      - name: Compare public ZIP to the exact tagged sources
+        if: github.event_name == 'release'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $name = (Get-Content -Raw -Encoding utf8 ./VERSION.json | ConvertFrom-Json).asset
+          $asset = Join-Path $env:RUNNER_TEMP $name
+          gh release download $env:GITHUB_REF_NAME --repo $env:GITHUB_REPOSITORY -p "$name" -p "$name.sha256" -D $env:RUNNER_TEMP
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -B -X utf8 ./运行环境/verify_release.py --zip "$asset"

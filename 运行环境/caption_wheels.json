@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://files.pythonhosted.org/packages/e9/cf/29c88ff25004b8ab6e6f93cd3a27cc259ab7dcb82b6a842e166b5ca85311/sherpa_onnx-1.13.7-cp313-cp313-win_amd64.whl",
+    "sha256": "9fb46a9b0844b2636b099dfa5ef26513fa0b91df28cd710a97d1cda2c9344fec",
+    "size": 2282759
+  },
+  {
+    "url": "https://files.pythonhosted.org/packages/20/87/2ac78c15d4b6bc8ba663b4fef8a9d01ef32a09c336b828d27af3e4962116/sherpa_onnx_core-1.13.7-py3-none-win_amd64.whl",
+    "sha256": "cbcb78ef8a3bb74acf0b9d0a8715e9b857491be8e2b1e8f589f09ecf3d2f2a0b",
+    "size": 16526006
+  }
+]

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{title}} · 会议复盘 V2</title>
+<style>
+{{style}}
+</style>
+</head>
+<body id="top">
+<header class="hd"><div class="hd-in">
+<div class="eyebrow">会议复盘　/　V2　·　仅限内部</div>
+<h1>{{title}}</h1>
+<div class="meta">{{meta}}</div>
+<nav>{{nav}}<a href="#proof">原文索引</a></nav></div></header>
+<main class="wrap">
+{{lead}}
+{{cards}}
+<footer id="proof">
+<h2>原文索引 <small>{{num}} 段</small></h2>
+<p>点击编号查看原始段落。回听依赖同目录下的原始录音，浏览器若未定位请按标示时间拖动。用浏览器后退返回引用处。</p>
+{{proof}}
+</footer></main>
+<a class="up" href="#top">目录 ↑</a>
+<script>
+function reveal(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target && target.tagName==='DETAILS'){target.open=true;target.scrollIntoView({block:'start'});}
+}
+addEventListener('hashchange',reveal);reveal();
+</script>
+</body></html>
